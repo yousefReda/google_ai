@@ -1,0 +1,5 @@
+{
+  "name": "الموديل الخفي (The Hidden Model)",
+  "description": "An AI-powered fashion photography app. Upload an image of a clothing item, choose a pose, background, and artistic style, and the app will generate a professional-looking product photo with the garment on an invisible mannequin.",
+  "requestFramePermissions": []
+}
